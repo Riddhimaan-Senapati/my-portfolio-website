@@ -47,7 +47,7 @@ export const saveTurns = async (conversationId: string, turns: Turn[]) => {
   }
 }
 
-/** Simple health probe used by `npm run db:check`. */
+/** Simple health probe used by `bun run db:check`. */
 export const pingDatabase = async () => {
   const db = getDb()
   if (!db) return { ok: false as const, reason: 'DATABASE_URL is not set' }

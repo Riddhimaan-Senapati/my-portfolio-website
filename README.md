@@ -21,7 +21,7 @@ This website is built with **Next.js** and hosted on **Vercel**.
 ├── .git/                     # Git version control files
 ├── .gitignore                # Specifies intentionally untracked files to ignore
 ├── package.json              # Project metadata and dependencies
-├── package-lock.json         # Records the exact dependency tree
+├── bun.lock                  # Records the exact dependency tree
 ├── next-env.d.ts             # TypeScript declaration for Next.js environment
 ├── tsconfig.json             # TypeScript compiler configuration
 ├── tailwind.config.ts        # Tailwind CSS configuration
