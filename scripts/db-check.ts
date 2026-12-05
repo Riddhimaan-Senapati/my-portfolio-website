@@ -2,7 +2,7 @@
  * Confirms the configured Supabase project is reachable and has the schema.
  *
  * Run after pointing DATABASE_URL at a new project:
- *   npm run db:push && npm run db:check
+ *   bun run db:push && bun run db:check
  *
  * Standalone on purpose: no `@/` path aliases and no app imports, so it runs
  * under plain `node --experimental-strip-types` without a bundler.
@@ -37,7 +37,7 @@ try {
 
   if (missing.length > 0) {
     console.error(`✗ missing tables: ${missing.join(', ')}`)
-    console.error('\n  Run: npm run db:push')
+    console.error('\n  Run: bun run db:push')
     process.exit(1)
   }
 
@@ -53,7 +53,7 @@ try {
   console.error(`✗ ${error instanceof Error ? error.message : String(error)}`)
   console.error('\n  If the project was paused for inactivity, resume it in the Supabase')
   console.error('  dashboard. If it was deleted, create a new one, update DATABASE_URL,')
-  console.error('  then run: npm run db:push')
+  console.error('  then run: bun run db:push')
   process.exit(1)
 } finally {
   await sql.end({ timeout: 5 })

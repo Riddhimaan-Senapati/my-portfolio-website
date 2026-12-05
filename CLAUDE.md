@@ -10,16 +10,16 @@ This is a personal portfolio website built with Next.js 15, React 19, TypeScript
 
 ```bash
 # Development server (uses Turbopack for faster builds)
-npm run dev
+bun run dev
 
 # Production build
-npm run build
+bun run build
 
 # Start production server (must build first)
-npm start
+bun run start
 
 # Lint the codebase
-npm run lint
+bun run lint
 ```
 
 ## Architecture
